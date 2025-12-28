@@ -1,0 +1,8 @@
+export { Hero } from './Hero'
+export { Stats } from './Stats'
+export { Features } from './Features'
+export { HowItWorks } from './HowItWorks'
+export { Testimonials } from './Testimonials'
+export { PricingPreview } from './PricingPreview'
+export { FAQ } from './FAQ'
+export { CTA } from './CTA'
