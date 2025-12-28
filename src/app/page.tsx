@@ -1,31 +1,19 @@
-import { Header } from '@/components/layout/Header'
-import { Footer } from '@/components/layout/Footer'
-import {
-  Hero,
-  Stats,
-  Features,
-  HowItWorks,
-  Testimonials,
-  PricingPreview,
-  FAQ,
-  CTA
-} from '@/components/landing'
+import { HeroWith3D } from '@/components/landing/HeroWith3D'
+import { ServicesPremium } from '@/components/landing/ServicesPremium'
+import { TestimonialsPremium } from '@/components/landing/TestimonialsPremium'
+import { ProcessPremium, CTAPremium } from '@/components/landing/ProcessPremium'
+import { HeaderPremium, FooterPremium } from '@/components/layout/PremiumLayout'
 
-export default function HomePage() {
+export default function Home() {
   return (
-    <>
-      <Header />
-      <main>
-        <Hero />
-        <Stats />
-        <Features />
-        <HowItWorks />
-        <Testimonials />
-        <PricingPreview />
-        <FAQ />
-        <CTA />
-      </main>
-      <Footer />
-    </>
+    <main className="bg-[#0a0f1a]">
+      <HeaderPremium />
+      <HeroWith3D />
+      <ServicesPremium />
+      <ProcessPremium />
+      <TestimonialsPremium />
+      <CTAPremium />
+      <FooterPremium />
+    </main>
   )
 }

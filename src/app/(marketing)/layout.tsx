@@ -1,5 +1,4 @@
-import { Header } from '@/components/layout/Header'
-import { Footer } from '@/components/layout/Footer'
+import { HeaderPremium, FooterPremium } from '@/components/layout/PremiumLayout'
 
 export default function MarketingLayout({
     children,
@@ -7,10 +6,10 @@ export default function MarketingLayout({
     children: React.ReactNode
 }) {
     return (
-        <div className="flex min-h-screen flex-col">
-            <Header />
+        <div className="flex min-h-screen flex-col bg-[#0a0f1a]">
+            <HeaderPremium />
             <main className="flex-1">{children}</main>
-            <Footer />
+            <FooterPremium />
         </div>
     )
 }

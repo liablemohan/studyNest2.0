@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { Bell, Menu, Search, User } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { ThemeToggle } from '@/components/ui/ThemeToggle'
 import {
     DropdownMenu,
     DropdownMenuContent,
@@ -27,7 +28,7 @@ export function DashboardHeader({ onMenuClick }: DashboardHeaderProps) {
     }
 
     return (
-        <header className="sticky top-0 z-40 h-16 bg-white border-b border-border flex items-center justify-between px-4 lg:px-6">
+        <header className="sticky top-0 z-40 h-16 bg-white dark:bg-brand-800 border-b border-border flex items-center justify-between px-4 lg:px-6 transition-colors">
             {/* Left side - Mobile menu & Search */}
             <div className="flex items-center gap-4">
                 {/* Mobile menu button */}
@@ -40,7 +41,7 @@ export function DashboardHeader({ onMenuClick }: DashboardHeaderProps) {
                 </button>
 
                 {/* Search */}
-                <div className="hidden sm:flex items-center gap-2 bg-muted rounded-lg px-3 py-2 w-64">
+                <div className="hidden sm:flex items-center gap-2 bg-muted dark:bg-brand-700 rounded-lg px-3 py-2 w-64">
                     <Search className="h-4 w-4 text-muted-foreground" />
                     <input
                         type="text"
@@ -50,8 +51,10 @@ export function DashboardHeader({ onMenuClick }: DashboardHeaderProps) {
                 </div>
             </div>
 
-            {/* Right side - Notifications & User */}
+            {/* Right side - Theme Toggle, Notifications & User */}
             <div className="flex items-center gap-3">
+                {/* Theme Toggle */}
+                <ThemeToggle variant="icon" />
                 {/* Notifications */}
                 <DropdownMenu>
                     <DropdownMenuTrigger asChild>

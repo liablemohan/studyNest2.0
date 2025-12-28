@@ -42,7 +42,7 @@ export function DashboardSidebar() {
     return (
         <aside
             className={cn(
-                'hidden lg:flex flex-col bg-white border-r border-border h-screen sticky top-0 transition-all duration-300',
+                'hidden lg:flex flex-col bg-white dark:bg-brand-800 border-r border-border h-screen sticky top-0 transition-all duration-300',
                 collapsed ? 'w-16' : 'w-64'
             )}
         >
@@ -50,18 +50,22 @@ export function DashboardSidebar() {
             <div className="h-16 flex items-center justify-between px-4 border-b border-border">
                 {!collapsed && (
                     <Link href="/" className="flex items-center space-x-2">
-                        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-500 text-white font-bold">
-                            S
-                        </div>
+                        <img
+                            src="/logo.png"
+                            alt={siteConfig.name}
+                            className="h-10 w-auto"
+                        />
                         <span className="text-lg font-display font-bold text-brand-500">
                             {siteConfig.name}
                         </span>
                     </Link>
                 )}
                 {collapsed && (
-                    <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-500 text-white font-bold mx-auto">
-                        S
-                    </div>
+                    <img
+                        src="/logo.png"
+                        alt={siteConfig.name}
+                        className="h-8 w-auto mx-auto"
+                    />
                 )}
             </div>
 

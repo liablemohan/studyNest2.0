@@ -42,7 +42,7 @@ export default function DashboardLayout({
     }
 
     return (
-        <div className="flex h-screen bg-beige-50">
+        <div className="flex h-screen bg-beige-50 dark:bg-brand-900 transition-colors">
             {/* Desktop Sidebar */}
             {isAdminRoute ? <AdminSidebar /> : <DashboardSidebar />}
 
@@ -59,7 +59,7 @@ export default function DashboardLayout({
             {/* Main Content */}
             <div className="flex-1 flex flex-col overflow-hidden">
                 <DashboardHeader onMenuClick={() => setMobileMenuOpen(true)} />
-                <main className="flex-1 overflow-y-auto p-4 lg:p-6">
+                <main className="flex-1 overflow-y-auto p-4 lg:p-6 bg-beige-50 dark:bg-brand-900 transition-colors">
                     {children}
                 </main>
             </div>
@@ -94,12 +94,12 @@ function MobileSidebar({
                             href={item.href}
                             onClick={onClose}
                             className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${isActive
-                                    ? isAdmin
-                                        ? 'bg-white text-brand-500'
-                                        : 'bg-brand-500 text-white'
-                                    : isAdmin
-                                        ? 'text-beige-200 hover:bg-brand-400'
-                                        : 'text-muted-foreground hover:bg-muted'
+                                ? isAdmin
+                                    ? 'bg-white text-brand-500'
+                                    : 'bg-brand-500 text-white'
+                                : isAdmin
+                                    ? 'text-beige-200 hover:bg-brand-400'
+                                    : 'text-muted-foreground hover:bg-muted'
                                 }`}
                         >
                             {item.title}
