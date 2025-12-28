@@ -18,6 +18,10 @@ export const mainNav: NavItem[] = [
         href: '/pricing',
     },
     {
+        title: 'Partners',
+        href: '/partners',
+    },
+    {
         title: 'FAQ',
         href: '/faq',
     },
